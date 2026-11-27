@@ -1,6 +1,17 @@
-import React from "react";
-const Card = ({ card }) => {
+import { useState } from "react";
+
+//import Cards from "../Cards/Cards";
+const Card = ({ card, selectedCards, setSelectedCards }) => {
     console.log(card);
+
+    //const [isSelected, setIsSelected] = useState(false);
+    const isSelected = selectedCards.some((item) => item.id === card.id);
+
+    const handleAddedCard = () => {
+        // console.log(card);
+        // setIsSelected(true);
+        setSelectedCards([...selectedCards, card]);
+    };
     return (
         <div>
             <div className="card bg-base-100 shadow-sm">
@@ -56,8 +67,12 @@ const Card = ({ card }) => {
                         ))}
                     </ul>
                     <div className="mt-3">
-                        <button className="btn text-white bg-gradient-to-r from-violet-800 to-fuchsia-800 font-normal rounded-3xl btn-block">
-                            Buy Now
+                        <button
+                            className={`btn  font-normal rounded-3xl btn-block ${isSelected == true ? "text-white bg-green-400 font-normal" : "text-white bg-gradient-to-r from-violet-800 to-fuchsia-800"}`}
+                            onClick={handleAddedCard}
+                            disabled={isSelected === true ? true : false}
+                        >
+                            {isSelected === true ? "Added Card" : "Buy Now"}
                         </button>
                     </div>
                 </div>
