@@ -1,0 +1,146 @@
+[
+    {
+        "id": 1,
+        "cardName": "Starter Plan",
+        "description": "Perfect for beginners who want to explore essential features.",
+        "price": 9,
+        "period": "monthly",
+        "tag": "New",
+        "tagType": "new",
+        "features": [
+            "Access to basic tools",
+            "5 projects",
+            "1 GB cloud storage",
+            "Email support",
+            "Basic templates"
+        ]
+    },
+    {
+        "id": 2,
+        "cardName": "Basic Plan",
+        "description": "A simple plan for individuals with basic needs.",
+        "price": 19,
+        "period": "monthly",
+        "tag": "",
+        "tagType": "",
+        "features": [
+            "Access to essential tools",
+            "10 projects",
+            "5 GB cloud storage",
+            "Standard email support",
+            "Basic analytics"
+        ]
+    },
+    {
+        "id": 3,
+        "cardName": "Standard Plan",
+        "description": "Get more features and flexibility for everyday work.",
+        "price": 29,
+        "period": "monthly",
+        "tag": "Popular",
+        "tagType": "popular",
+        "features": [
+            "Access to all standard tools",
+            "25 projects",
+            "20 GB cloud storage",
+            "Priority email support",
+            "Advanced templates"
+        ]
+    },
+    {
+        "id": 4,
+        "cardName": "Professional Plan",
+        "description": "Designed for professionals who need advanced tools.",
+        "price": 49,
+        "period": "monthly",
+        "tag": "Best Seller",
+        "tagType": "best-seller",
+        "features": [
+            "Access to professional tools",
+            "Unlimited projects",
+            "50 GB cloud storage",
+            "Priority customer support",
+            "Advanced analytics"
+        ]
+    },
+    {
+        "id": 5,
+        "cardName": "Business Plan",
+        "description": "A complete solution for small and growing businesses.",
+        "price": 99,
+        "period": "yearly",
+        "tag": "Popular",
+        "tagType": "popular",
+        "features": [
+            "All business tools",
+            "Team collaboration",
+            "100 GB cloud storage",
+            "Dedicated email support",
+            "Business analytics"
+        ]
+    },
+    {
+        "id": 6,
+        "cardName": "Premium Plan",
+        "description": "Enjoy premium features with greater flexibility.",
+        "price": 149,
+        "period": "yearly",
+        "tag": "Best Seller",
+        "tagType": "best-seller",
+        "features": [
+            "Access to all premium tools",
+            "Unlimited projects",
+            "200 GB cloud storage",
+            "24/7 priority support",
+            "Premium analytics"
+        ]
+    },
+    {
+        "id": 7,
+        "cardName": "Lifetime Plan",
+        "description": "Pay once and enjoy lifetime access to all essential features.",
+        "price": 199,
+        "period": "one-time",
+        "tag": "Limited Offer",
+        "tagType": "new",
+        "features": [
+            "Lifetime access to tools",
+            "Unlimited projects",
+            "100 GB cloud storage",
+            "Lifetime email support",
+            "Free future updates"
+        ]
+    },
+    {
+        "id": 8,
+        "cardName": "Team Plan",
+        "description": "Collaborate with your team using powerful shared tools.",
+        "price": 249,
+        "period": "yearly",
+        "tag": "New",
+        "tagType": "new",
+        "features": [
+            "All team collaboration tools",
+            "Up to 10 team members",
+            "250 GB cloud storage",
+            "Team priority support",
+            "Team performance reports"
+        ]
+    },
+    {
+        "id": 9,
+        "cardName": "Enterprise Plan",
+        "description": "A powerful solution for large organizations and enterprises.",
+        "price": 499,
+        "period": "yearly",
+        "tag": "Best Seller",
+        "tagType": "best-seller",
+        "features": [
+            "All enterprise tools",
+            "Unlimited team members",
+            "1 TB cloud storage",
+            "Dedicated account manager",
+            "Custom analytics and reports"
+        ]
+    }
+]
