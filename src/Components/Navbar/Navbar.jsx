@@ -78,7 +78,6 @@ const Navbar = () => {
                     <ul>
                         <li>Login</li>
                     </ul>
-                    {/* bg-[#9514FA] */}
                     <button className="btn btn-xs bg-gradient-to-r from-violet-800 to-fuchsia-800 text-white p-4 rounded-4xl">
                         Get Started
                     </button>

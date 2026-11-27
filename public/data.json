@@ -3,8 +3,9 @@
         "id": 1,
         "cardName": "Starter Plan",
         "description": "Perfect for beginners who want to explore essential features.",
-        "price": 9,
+        "price": 18,
         "period": "monthly",
+        "image": "/images/writing_2327400 1.png",
         "tag": "New",
         "tagType": "new",
         "features": [
@@ -19,10 +20,11 @@
         "id": 2,
         "cardName": "Basic Plan",
         "description": "A simple plan for individuals with basic needs.",
-        "price": 19,
+        "price": 35,
         "period": "monthly",
-        "tag": "",
-        "tagType": "",
+        "image": "/images/design-tool.png",
+        "tag": "Limited Offer",
+        "tagType": "limited",
         "features": [
             "Access to essential tools",
             "10 projects",
@@ -37,6 +39,7 @@
         "description": "Get more features and flexibility for everyday work.",
         "price": 29,
         "period": "monthly",
+        "image": "/images/social-media.png",
         "tag": "Popular",
         "tagType": "popular",
         "features": [
@@ -53,6 +56,7 @@
         "description": "Designed for professionals who need advanced tools.",
         "price": 49,
         "period": "monthly",
+        "image": "/images/operation.png",
         "tag": "Best Seller",
         "tagType": "best-seller",
         "features": [
@@ -69,6 +73,7 @@
         "description": "A complete solution for small and growing businesses.",
         "price": 99,
         "period": "yearly",
+        "image": "/images/portfolio.png",
         "tag": "Popular",
         "tagType": "popular",
         "features": [
@@ -85,6 +90,7 @@
         "description": "Enjoy premium features with greater flexibility.",
         "price": 149,
         "period": "yearly",
+        "image": "/images/shopping-cart.png",
         "tag": "Best Seller",
         "tagType": "best-seller",
         "features": [
@@ -101,8 +107,9 @@
         "description": "Pay once and enjoy lifetime access to all essential features.",
         "price": 199,
         "period": "one-time",
+        "image": "/images/design-tool.png",
         "tag": "Limited Offer",
-        "tagType": "new",
+        "tagType": "limited",
         "features": [
             "Lifetime access to tools",
             "Unlimited projects",
@@ -117,6 +124,7 @@
         "description": "Collaborate with your team using powerful shared tools.",
         "price": 249,
         "period": "yearly",
+        "image": "/images/writing_2327400 1.png",
         "tag": "New",
         "tagType": "new",
         "features": [
@@ -133,6 +141,7 @@
         "description": "A powerful solution for large organizations and enterprises.",
         "price": 499,
         "period": "yearly",
+        "image": "/images/operation.png",
         "tag": "Best Seller",
         "tagType": "best-seller",
         "features": [

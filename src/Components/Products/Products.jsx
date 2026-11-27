@@ -5,7 +5,7 @@ const Products = ({ cards }) => {
     console.log(cards);
     return (
         <div>
-            <div className="grid grid-cols-3 px-40 gap-6">
+            <div className="grid grid-cols-3 px-40 gap-6 mb-20">
                 {cards.map((card, ind) => (
                     <Card key={ind} card={card}></Card>
                 ))}
