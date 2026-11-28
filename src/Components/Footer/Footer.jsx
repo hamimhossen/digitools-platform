@@ -6,13 +6,13 @@ import { TbBrandInstagramFilled } from "react-icons/tb";
 const Footer = () => {
     return (
         <div>
-            <div className="bg-[#101727] px-40">
-                <div className="flex justify-between py-16">
+            <div className="bg-[#101727] md:px-40 px-6">
+                <div className="flex md:flex-row flex-col justify-between py-16">
                     <div>
                         <h2 className="text-3xl font-medium mb-3 text-white">
                             DigiTools
                         </h2>
-                        <p className="text-[14px] text-gray-400">
+                        <p className="text-[14px] text-gray-400 md:mb-0 mb-4">
                             Premium digital tools for creators, <br />{" "}
                             professionals, and businesses. Work smarter <br />{" "}
                             with our suite of powerful tools.
@@ -20,7 +20,7 @@ const Footer = () => {
                     </div>
                     <div>
                         <h2 className="text-lg text-gray-200 mb-1">Product</h2>
-                        <ul className="text-gray-400 text-[14px]">
+                        <ul className="text-gray-400 text-[14px] md:mb-0 mb-4">
                             <li className="mb-1">Features</li>
                             <li className="mb-1">Pricing</li>
                             <li className="mb-1">Templates</li>
@@ -29,7 +29,7 @@ const Footer = () => {
                     </div>
                     <div>
                         <h2 className="text-lg text-gray-200 mb-1">Company</h2>
-                        <ul className="text-gray-400 text-[14px]">
+                        <ul className="text-gray-400 text-[14px] md:mb-0 mb-4">
                             <li className="mb-1">About</li>
                             <li className="mb-1">Blog</li>
                             <li className="mb-1">Careers</li>
@@ -40,7 +40,7 @@ const Footer = () => {
                         <h2 className="text-lg text-gray-200 mb-1">
                             Resources
                         </h2>
-                        <ul className="text-gray-400 text-[14px]">
+                        <ul className="text-gray-400 text-[14px] md:mb-0 mb-4">
                             <li className="mb-1">Documentation</li>
                             <li className="mb-1">Help Center</li>
                             <li className="mb-1">Community</li>
@@ -48,7 +48,7 @@ const Footer = () => {
                         </ul>
                     </div>
                     <div className="flex flex-col">
-                        <h2 className="text-lg text-gray-200 mb-1">
+                        <h2 className="text-lg text-gray-200 mb-2">
                             Social Links
                         </h2>
                         <div className="flex gap-2">

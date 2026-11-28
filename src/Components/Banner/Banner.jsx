@@ -4,7 +4,7 @@ import playPng from "../../assets/Play.png";
 const Banner = () => {
     return (
         <div>
-            <div className="flex justify-between items-center px-40 my-13">
+            <div className="flex md:flex-row flex-col justify-between items-center md:px-40 px-6 my-13">
                 <div>
                     <h2 className="border btn btn-xs text-sm rounded-2xl p-3 bg-[#E1E7FF] text-[#9514FA] mb-3">
                         New: AI-Powered Tools Available
@@ -25,7 +25,7 @@ const Banner = () => {
                     </button>
                 </div>
 
-                <div>
+                <div className="md:mt-0 mt-5">
                     <img className="h-130" src={bannerPng} alt="" />
                 </div>
             </div>

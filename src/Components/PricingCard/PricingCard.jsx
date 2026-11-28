@@ -4,14 +4,14 @@ const PricingCard = () => {
     return (
         <div>
             <div className="mb-18">
-                <h2 className="text-center text-3xl font-bold mb-3">
+                <h2 className="text-center text-3xl md:px-0 px-6 font-bold mb-3">
                     Simple, Transparent Pricing
                 </h2>
-                <p className="text-center text-xs text-gray-500 mb-7">
+                <p className="text-center md:px-0 px-6 text-xs text-gray-500 mb-7">
                     Choose the plan that fits your needs. Upgrade or downgrade
                     anytime.
                 </p>
-                <div className="grid grid-cols-3 px-40 gap-6">
+                <div className="grid md:grid-cols-3 grid-cols-1 md:px-40 px-6 gap-6">
                     <div className="card bg-gray-100 shadow-sm">
                         <div className="card-body">
                             <div className="mb-2">

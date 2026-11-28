@@ -11,7 +11,7 @@ const Cards = ({ fetchPromise, selectedCards, setSelectedCards }) => {
 
     return (
         <div>
-            <div className="px-40 flex flex-col justify-center mb-15">
+            <div className="md:px-40 px-6 flex flex-col justify-center mb-15">
                 <h2 className="text-center text-3xl font-bold mb-4">
                     Premium Digital Tools
                 </h2>

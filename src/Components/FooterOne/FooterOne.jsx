@@ -3,7 +3,7 @@ import React from "react";
 const FooterOne = () => {
     return (
         <div>
-            <div className="text-center p-18 bg-gradient-to-r from-violet-800 to-fuchsia-800">
+            <div className="text-center md:p-18 p-12 bg-gradient-to-r from-violet-800 to-fuchsia-800">
                 <h2 className="text-3xl text-white font-medium mb-4">
                     Ready To Transform Your Workflow?
                 </h2>

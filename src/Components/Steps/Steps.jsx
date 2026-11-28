@@ -11,8 +11,8 @@ const Steps = () => {
             <p className="text-center text-xs mb-7 text-gray-500">
                 Start using premium digital tools in minutes, not hours.
             </p>
-            <div className="flex px-40 justify-between">
-                <div className="card w-74 bg-base-100 card-md shadow-sm p-3">
+            <div className="flex md:flex-row flex-col md:px-40 px-6 justify-between">
+                <div className="card md:w-74 bg-base-100 card-md shadow-sm p-3 md:mb-0 mb-5">
                     <p className="self-end bg-violet-600 text-center rounded-full flex justify-center w-7 h-7 text-sm text-white items-center mb-3">
                         01
                     </p>
@@ -33,7 +33,7 @@ const Steps = () => {
                         </p>
                     </div>
                 </div>
-                <div className="card w-74 bg-base-100 card-md shadow-sm p-3">
+                <div className="card md:w-74 bg-base-100 card-md shadow-sm p-3 md:mb-0 mb-5">
                     <p className="self-end bg-violet-600 text-center rounded-full flex justify-center w-7 h-7 text-sm text-white items-center mb-3">
                         02
                     </p>
@@ -54,7 +54,7 @@ const Steps = () => {
                         </p>
                     </div>
                 </div>
-                <div className="card w-74 bg-base-100 card-md shadow-sm p-3">
+                <div className="card md:w-74 bg-base-100 card-md shadow-sm p-3">
                     <p className="self-end bg-violet-600 text-center rounded-full flex justify-center w-7 h-7 text-sm text-white items-center mb-3">
                         03
                     </p>

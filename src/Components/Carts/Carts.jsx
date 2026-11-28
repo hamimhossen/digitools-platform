@@ -20,7 +20,7 @@ const Carts = ({ selectedCards, setSelectedCards }) => {
     };
 
     return (
-        <div className="px-40 mb-20">
+        <div className="md:px-40 px-6 mb-20">
             <div className="border border-gray-200 rounded-lg p-5 ">
                 <h2 className="text-[20px] font-semibold mb-3">Your Cart</h2>
                 {selectedCards.map((card) => (
