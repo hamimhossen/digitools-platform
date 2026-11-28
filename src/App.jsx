@@ -4,6 +4,8 @@ import Badge from "./Components/Badge/Badge";
 import Banner from "./Components/Banner/Banner";
 import Cards from "./Components/Cards/Cards";
 import Navbar from "./Components/Navbar/Navbar";
+import Steps from "./Components/Steps/Steps";
+import PricingCard from "./Components/PricingCard/PricingCard";
 
 const fetchPromise = fetch("/data.json").then((res) => res.json());
 function App() {
@@ -24,6 +26,8 @@ function App() {
                     setSelectedCards={setSelectedCards}
                 ></Cards>
             </Suspense>
+            <Steps></Steps>
+            <PricingCard></PricingCard>
         </>
     );
 }
