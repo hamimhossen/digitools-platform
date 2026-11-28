@@ -1,3 +1,4 @@
+import { Suspense, useState } from "react";
 import "./App.css";
 import Badge from "./Components/Badge/Badge";
 import Banner from "./Components/Banner/Banner";
@@ -6,12 +7,23 @@ import Navbar from "./Components/Navbar/Navbar";
 
 const fetchPromise = fetch("/data.json").then((res) => res.json());
 function App() {
+    const [selectedCards, setSelectedCards] = useState([]);
+
     return (
         <>
-            <Navbar></Navbar>
+            <Navbar
+                selectedCards={selectedCards}
+                setSelectedCards={setSelectedCards}
+            ></Navbar>
             <Banner></Banner>
             <Badge></Badge>
-            <Cards fetchPromise={fetchPromise}></Cards>
+            <Suspense fallback={<h2>Loading...</h2>}>
+                <Cards
+                    fetchPromise={fetchPromise}
+                    selectedCards={selectedCards}
+                    setSelectedCards={setSelectedCards}
+                ></Cards>
+            </Suspense>
         </>
     );
 }

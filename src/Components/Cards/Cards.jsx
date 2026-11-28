@@ -3,13 +3,11 @@ import Products from "../Products/Products";
 import Carts from "../Carts/Carts";
 import Navbar from "../Navbar/Navbar";
 
-const Cards = ({ fetchPromise }) => {
+const Cards = ({ fetchPromise, selectedCards, setSelectedCards }) => {
     const cards = use(fetchPromise);
     console.log(cards);
 
     const [selected, setSelected] = useState("products");
-
-    const [selectedCards, setSelectedCards] = useState([]);
 
     return (
         <div>

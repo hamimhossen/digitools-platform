@@ -1,7 +1,7 @@
 import React from "react";
 import { FiShoppingCart } from "react-icons/fi";
 
-const Navbar = () => {
+const Navbar = ({ selectedCards, setSelectedCards }) => {
     return (
         <div>
             <div className="navbar bg-base-100 md:px-40 shadow-sm">
@@ -74,7 +74,13 @@ const Navbar = () => {
                     </ul>
                 </div>
                 <div className="navbar-end flex gap-5">
-                    <FiShoppingCart></FiShoppingCart>
+                    <div className="relative">
+                        <FiShoppingCart className="text-2xl" />
+
+                        <span className="absolute -top-2 -right-3 bg-red-500 text-white text-xs w-5 h-5 rounded-full flex items-center justify-center">
+                            {selectedCards.length}
+                        </span>
+                    </div>
                     <ul>
                         <li>Login</li>
                     </ul>
