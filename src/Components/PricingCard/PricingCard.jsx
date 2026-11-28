@@ -3,7 +3,7 @@ import React from "react";
 const PricingCard = () => {
     return (
         <div>
-            <div className="mb-17">
+            <div className="mb-18">
                 <h2 className="text-center text-3xl font-bold mb-3">
                     Simple, Transparent Pricing
                 </h2>

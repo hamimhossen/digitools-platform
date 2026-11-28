@@ -6,6 +6,8 @@ import Cards from "./Components/Cards/Cards";
 import Navbar from "./Components/Navbar/Navbar";
 import Steps from "./Components/Steps/Steps";
 import PricingCard from "./Components/PricingCard/PricingCard";
+import FooterOne from "./Components/FooterOne/FooterOne";
+import Footer from "./Components/Footer/Footer";
 
 const fetchPromise = fetch("/data.json").then((res) => res.json());
 function App() {
@@ -28,6 +30,8 @@ function App() {
             </Suspense>
             <Steps></Steps>
             <PricingCard></PricingCard>
+            <FooterOne></FooterOne>
+            <Footer></Footer>
         </>
     );
 }
